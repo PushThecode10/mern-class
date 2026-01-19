@@ -40,7 +40,7 @@ const Contect = () => {
       };
 
       const res = await axios.post(
-        "http://localhost:5000/api/student/create",
+        "https://mern-class-o0iz.onrender.com/api/student/create",
         payload,
         { withCredentials: true }
       );
