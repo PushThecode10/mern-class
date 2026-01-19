@@ -17,7 +17,7 @@ const HomePage = () => {
     formData.append("image", image);
 
     try {
-      await axios.post("http://localhost:5000/api/blogs/createBlog", formData);
+      await axios.post("https://mern-class-o0iz.onrender.com/api/blogs/createBlog", formData);
 
       alert("Blog created successfully!");
 
