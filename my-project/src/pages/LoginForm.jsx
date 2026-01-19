@@ -20,7 +20,7 @@ const LoginForm = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-        const res = await axios.post("http://localhost:5000/api/auth/register", formData);
+        const res = await axios.post("https://mern-class-o0iz.onrender.com/api/auth/register", formData);
         if(res.status === 201){
             alert("User registered successfully");
             setFormData({
