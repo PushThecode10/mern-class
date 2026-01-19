@@ -20,7 +20,7 @@ const nav = useNavigate();
     e.preventDefault();
     // Handle login logic here
     try {
-        const res = await axios.post("http://localhost:5000/api/auth/login", formData);
+        const res = await axios.post("https://mern-class-o0iz.onrender.com/api/auth/login", formData);
         if(res.status === 200){
             alert("User logged in successfully");
             localStorage.setItem("accesstoken", res.data.accessToken);
